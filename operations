@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main () {
+  float num1, num2;
+  float sum, quotient, difference, product;
+  
+  printf ("Input 2 values: ");
+  if (scanf ("%f %f", &num1, &num2)!= 2) {
+      printf ("You Entered Invalid Number.");
+  }
+    
+    sum = num1 + num2;
+    quotient= num1 / num2;
+    difference= num1 - num2;
+    product= num1 * num2;
+    
+    printf ("The sum is %.f\n", sum);
+    printf ("The quotient is %.2f\n", quotient);
+    printf ("The difference is %.f\n", difference);
+    printf ("The product is %.2f\n", product);
+    
+    
+    return 0;
+}
